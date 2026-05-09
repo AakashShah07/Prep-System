@@ -1,0 +1,88 @@
+import { Achievement } from '../types';
+
+export const ACHIEVEMENTS: Achievement[] = [
+  {
+    id: 'first-quest',
+    title: 'Awakened Hunter',
+    description: 'Complete your first quest',
+    icon: 'sword',
+    condition: { type: 'quests_completed', count: 1 },
+  },
+  {
+    id: 'streak-3',
+    title: 'Consistent Hunter',
+    description: 'Maintain a 3-day streak',
+    icon: 'fire',
+    condition: { type: 'streak', days: 3 },
+  },
+  {
+    id: 'streak-7',
+    title: 'Relentless',
+    description: 'Maintain a 7-day streak',
+    icon: 'flame',
+    condition: { type: 'streak', days: 7 },
+  },
+  {
+    id: 'streak-14',
+    title: "Shadow Monarch's Discipline",
+    description: 'Perfect 14-day streak',
+    icon: 'crown',
+    condition: { type: 'streak', days: 14 },
+  },
+  {
+    id: 'rank-c',
+    title: 'Rising Hunter',
+    description: 'Reach C-Rank',
+    icon: 'arrow-up',
+    condition: { type: 'rank_reached', rank: 'C' },
+  },
+  {
+    id: 'rank-a',
+    title: 'National Level',
+    description: 'Reach A-Rank',
+    icon: 'star',
+    condition: { type: 'rank_reached', rank: 'A' },
+  },
+  {
+    id: 'rank-s',
+    title: 'Shadow Monarch',
+    description: 'Reach S-Rank',
+    icon: 'trophy',
+    condition: { type: 'rank_reached', rank: 'S' },
+  },
+  {
+    id: 'boss-1',
+    title: 'Igris Defeated',
+    description: 'Complete Mock Test 1',
+    icon: 'shield',
+    condition: { type: 'boss_defeated', day: 9 },
+  },
+  {
+    id: 'boss-2',
+    title: 'Beru Slain',
+    description: 'Complete Mock Test 2',
+    icon: 'zap',
+    condition: { type: 'boss_defeated', day: 12 },
+  },
+  {
+    id: 'boss-3',
+    title: 'Monarch Vanquished',
+    description: 'Complete the Final Mock',
+    icon: 'skull',
+    condition: { type: 'boss_defeated', day: 14 },
+  },
+  {
+    id: 'coding-master',
+    title: 'Code Sovereign',
+    description: 'Coding stat reaches 50',
+    icon: 'code',
+    condition: { type: 'stat_reached', stat: 'coding', value: 50 },
+  },
+  {
+    id: 'all-quests',
+    title: 'System Complete',
+    description: 'Complete all 14 quests',
+    icon: 'check-circle',
+    condition: { type: 'quests_completed', count: 14 },
+  },
+];
